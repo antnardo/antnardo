@@ -8,7 +8,7 @@ used in my own work before it is released.
 
 ### Published packages
 
-| Package | PyPI | What it does |
+| Package | PyPI / CTAN | What it does |
 | --- | --- | --- |
 | [odsslicer](https://github.com/antnardo/odsslicer) | [![PyPI](https://img.shields.io/pypi/v/odsslicer)](https://pypi.org/project/odsslicer/) | Reads and writes `.ods` files (LibreOffice Calc) with numpy-style indexing, `sheet["A1:B3"]`, and keeps formats, formulas and styles on the way back. |
 | [latexdetok](https://github.com/antnardo/latexdetok) | [![PyPI](https://img.shields.io/pypi/v/latexdetok)](https://pypi.org/project/latexdetok/) | A tolerant LaTeX tokeniser: a tree of groups and commands that rewrites the source byte for byte, and a `latexdetok check` command that says what is wrong better than TeX does. |
@@ -18,6 +18,7 @@ used in my own work before it is released.
 | [latex-figures](https://github.com/antnardo/latex_figures) | [![PyPI](https://img.shields.io/pypi/v/latex-figures)](https://pypi.org/project/latex-figures/) | matplotlib figures that match their LaTeX document: size in cm, fonts, preamble, decimal comma, cropping. |
 | [liveboxapi](https://github.com/antnardo/liveboxapi) | [![PyPI](https://img.shields.io/pypi/v/liveboxapi)](https://pypi.org/project/liveboxapi/) | A synchronous client for Orange Livebox routers: read the state, change the settings, and ask the box what else it can do. |
 | [trombinoscope](https://github.com/antnardo/trombinoscope) | [![PyPI](https://img.shields.io/pypi/v/trombinoscope)](https://pypi.org/project/trombinoscope/) | A printable photo directory from a folder of raw photos and a list: every face framed the same way, colours evened out across the batch. Documentation in French. |
+| [wrapblock](https://github.com/antnardo/wrapblock) | [![GitHub tag](https://img.shields.io/github/v/tag/antnardo/wrapblock)](https://github.com/antnardo/wrapblock/tags) | A LaTeX package: an image beside its own text, which wraps around it and runs below. Lists and equations are wrapped too, the image and the lines beside it stay on one page, with pdfLaTeX and LuaLaTeX, tagged PDF included. |
 
 ### Other projects
 
