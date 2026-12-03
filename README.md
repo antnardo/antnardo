@@ -17,18 +17,23 @@ used in my own work before it is released.
 | [texformules](https://github.com/antnardo/texformules) | [![PyPI](https://img.shields.io/pypi/v/texformules)](https://pypi.org/project/texformules/) | LaTeX formulas typeset in one batch, cached as PNG and one-page PDF with their baseline. |
 | [latex-figures](https://github.com/antnardo/latex_figures) | [![PyPI](https://img.shields.io/pypi/v/latex-figures)](https://pypi.org/project/latex-figures/) | matplotlib figures that match their LaTeX document: size in cm, fonts, preamble, decimal comma, cropping. |
 | [liveboxapi](https://github.com/antnardo/liveboxapi) | [![PyPI](https://img.shields.io/pypi/v/liveboxapi)](https://pypi.org/project/liveboxapi/) | A synchronous client for Orange Livebox routers: read the state, change the settings, and ask the box what else it can do. |
-| [trombinoscope](https://github.com/antnardo/trombinoscope) | [![PyPI](https://img.shields.io/pypi/v/trombinoscope)](https://pypi.org/project/trombinoscope/) | A printable photo directory from a folder of raw photos and a list: every face framed the same way, colours evened out across the batch. Documentation in French. |
 | [wrapblock](https://github.com/antnardo/wrapblock) | [![CTAN](https://img.shields.io/ctan/v/wrapblock)](https://ctan.org/pkg/wrapblock) | A LaTeX package: an image beside its own text, which wraps around it and runs below. Lists and equations are wrapped too, the image and the lines beside it stay on one page, with pdfLaTeX and LuaLaTeX, tagged PDF included. |
 
 ### Other projects
 
-- [icalsync](https://github.com/antnardo/icalsync): events with a stable key,
-  kept up to date in macOS Calendar or in an iCalendar file, in French.
-- [bpaye](https://github.com/antnardo/bpaye): a French teacher's payslips,
-  computed, forecast and read back from the PDF, in French.
+#### In English
+
 - [synologygofilehosting](https://github.com/antnardo/synologygofilehosting) and
   [synodl-firefox](https://github.com/antnardo/synodl-firefox): two small
   add-ons for Synology Download Station.
+
+#### In French
+
+| Project | Description | Description en français |
+| --- | --- | --- |
+| [trombinoscope](https://github.com/antnardo/trombinoscope) [![PyPI](https://img.shields.io/pypi/v/trombinoscope)](https://pypi.org/project/trombinoscope/) | A printable photo directory from a folder of raw photos and a list: every face framed the same way, colours evened out across the batch. | Un trombinoscope PDF prêt à imprimer depuis un dossier de photos et une liste : chaque visage cadré de la même façon, couleurs harmonisées sur tout le lot. |
+| [icalsync](https://github.com/antnardo/icalsync) | Events with a stable key, kept up to date in macOS Calendar or in an iCalendar file. | Des événements à clé stable, posés dans Calendrier (macOS) ou dans un fichier iCalendar, et tenus à jour au passage suivant. |
+| [bpaye](https://github.com/antnardo/bpaye) | A French teacher's payslips, computed, forecast and read back from the PDF. | Les bulletins de paye des enseignants de l'Éducation nationale, recalculés ligne à ligne, anticipés et comparés au bulletin PDF. |
 
 Bug reports and questions are welcome in the issues of each repository.
 
