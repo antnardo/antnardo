@@ -23,9 +23,10 @@ used in my own work before it is released.
 
 #### In English
 
-- [synologygofilehosting](https://github.com/antnardo/synologygofilehosting) and
-  [synodl-firefox](https://github.com/antnardo/synodl-firefox): two small
-  add-ons for Synology Download Station.
+| Project | Description |
+| --- | --- |
+| [synologygofilehosting](https://github.com/antnardo/synologygofilehosting) | A file-hosting module for Synology Download Station: gofile.io links downloaded directly, without going through a browser. |
+| [synodl-firefox](https://github.com/antnardo/synodl-firefox) | A Firefox extension that sends a link to Synology Download Station from the context menu. |
 
 #### In French
 
