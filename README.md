@@ -27,6 +27,7 @@ used in my own work before it is released.
 | --- | --- |
 | [synologygofilehosting](https://github.com/antnardo/synologygofilehosting) | A file-hosting module for Synology Download Station: gofile.io links downloaded directly, without going through a browser. |
 | [synodl-firefox](https://github.com/antnardo/synodl-firefox) | A Firefox extension that sends a link to Synology Download Station from the context menu. |
+| [pm5-csafe](https://github.com/antnardo/pm5-csafe) | Talk to a Concept2 PM5 rowing monitor over USB or Bluetooth: a Python library, an Arduino library for the ESP32, and a guide to the CSAFE protocol with every byte explained. Unofficial. |
 
 #### In French
 
