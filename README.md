@@ -2,7 +2,7 @@
 
 I write Python tools for the jobs I would otherwise keep doing by hand:
 spreadsheets, PDF layout, LaTeX sources, class material. Most of them grew out
-of teaching; eleven became packages published on PyPI, and two on CTAN. Each
+of teaching; twelve became packages published on PyPI, and two on CTAN. Each
 package is typed, tested in CI across the Python versions it supports, and
 used in my own work before it is released.
 
@@ -17,6 +17,7 @@ used in my own work before it is released.
 | [texformules](https://github.com/antnardo/texformules) | [![PyPI](https://img.shields.io/pypi/v/texformules)](https://pypi.org/project/texformules/) | LaTeX formulas typeset in one batch, cached as PNG and one-page PDF with their baseline. |
 | [latex-figures](https://github.com/antnardo/latex_figures) | [![PyPI](https://img.shields.io/pypi/v/latex-figures)](https://pypi.org/project/latex-figures/) | matplotlib figures that match their LaTeX document: size in cm, fonts, preamble, decimal comma, cropping. |
 | [liveboxapi](https://github.com/antnardo/liveboxapi) | [![PyPI](https://img.shields.io/pypi/v/liveboxapi)](https://pypi.org/project/liveboxapi/) | A synchronous client for Orange Livebox routers: read the state, change the settings, and ask the box what else it can do. |
+| [markextend](https://github.com/antnardo/markextend) | [![PyPI](https://img.shields.io/pypi/v/markextend)](https://pypi.org/project/markextend/) | Extended Markdown for web sites: classes, boxes, formulas for KaTeX, sized images and file tags, rendered to HTML that is safe under a strict CSP. |
 | [wrapblock](https://github.com/antnardo/wrapblock) | [![CTAN](https://img.shields.io/ctan/v/wrapblock)](https://ctan.org/pkg/wrapblock) | A LaTeX package: an image beside its own text, which wraps around it and runs below. Lists and equations are wrapped too, the image and the lines beside it stay on one page, with pdfLaTeX and LuaLaTeX, tagged PDF included. |
 
 ### Other projects
